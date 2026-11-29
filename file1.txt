@@ -1,1 +1,3 @@
 "Hello from master - file 1" 
+"Developing login module"
+"Adding secure credentials"
